@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+streamlit
+httpx
+python-dotenv
+pydantic
+langchain
+langchain-core
+langchain-nvidia-ai-endpoints
+langgraph
